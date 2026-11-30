@@ -6,6 +6,13 @@ Things that help rankings but need a person: listings on other sites, logins the
 
 ## Open
 
+- [ ] **Fix the SEO data secret so the weekly routine can read Search Console** · High · ~10 min · since 30 Nov 2026
+  - Why: on 30 Nov the private endpoint (banorachiropractic.com.au/api/seo-data/) rejected the routine's `SEO_DATA_SECRET` with 401 Unauthorized. With no data, the weekly run could make no SEO changes and could not check the Google review count.
+  - Steps:
+    1. In Vercel, open the banora-website project, then Settings, then Environment Variables, and note the value of `SEO_DATA_SECRET`.
+    2. In the Claude Code cloud environment for the weekly routine, make sure `SEO_DATA_SECRET` holds exactly the same value (watch for stray spaces or an older value after a redeploy).
+    3. If Vercel was changed recently, redeploy so the new value is live.
+
 - [ ] **Clean up directory listings so every one says exactly "Banora Chiropractic"** · High · ~45 min · since 19 Oct 2026
   - Why: matching name, address and phone everywhere is a core local-ranking and AI-citation signal. A different business, "Banora-Tweed Family Chiropractic Centre", is still indexed, and AI tools can blend the two.
   - Steps:
