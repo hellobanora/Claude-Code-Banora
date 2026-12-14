@@ -51,6 +51,11 @@ export const services: Service[] = [
     ],
     relatedConditions: ['back-pain', 'neck-pain', 'headaches-migraines'],
     relatedServices: ['posture-correction', 'sports-chiropractic'],
+    nearbyAreas: {
+      heading: 'Chiropractor in Tweed Heads South and nearby',
+      intro: "Our clinic is at 2/44 Greenway Drive in Tweed Heads South, with free parking out the front. Many patients also travel in from nearby suburbs. See how to find us from",
+      slugs: ['tweed-heads-south', 'banora-point', 'terranora'],
+    },
   },
   {
     slug: 'posture-correction',
@@ -79,6 +84,11 @@ export const services: Service[] = [
     ],
     relatedConditions: ['back-pain', 'neck-pain', 'headaches-migraines'],
     relatedServices: ['chiropractic-adjustments', 'sports-chiropractic'],
+    nearbyAreas: {
+      heading: 'Posture assessments in Tweed Heads South and nearby',
+      intro: "We assess posture at our clinic at 2/44 Greenway Drive in Tweed Heads South, and also see patients from surrounding suburbs. See how to find us from",
+      slugs: ['tweed-heads-south', 'banora-point', 'terranora'],
+    },
   },
   {
     slug: 'sports-chiropractic',
@@ -162,11 +172,17 @@ export const services: Service[] = [
       { question: 'Is chiropractic care safe during pregnancy?', answer: "Every pregnancy is different, so we start by asking about your health and any complications. For many women, gentle chiropractic care with techniques modified for pregnancy is a reasonable option, but it isn't right for everyone, and if we don't think it's suitable for you we'll tell you. If you're unsure, check with your midwife or doctor before booking." },
       { question: 'When can I start chiropractic care during pregnancy?', answer: "At any stage. Some women come in during the first trimester, while others start when discomfort shows up in the second or third. We adapt techniques and positioning as your pregnancy progresses." },
       { question: 'Will I have to lie on my stomach?', answer: "No. We use pregnancy pillows that support your bump, along with side-lying and seated positions, so you can stay comfortable for your whole visit." },
+      { question: 'Can I go to a chiropractor while pregnant?', answer: "Many women do. You can book at any stage of pregnancy. Tell us how far along you are and about any complications, and we'll assess whether gentle, modified care suits you. If it doesn't, we'll say so and suggest you speak with your midwife, obstetrician or GP. Results vary between individuals." },
       { question: 'Do I need a referral, and can I claim on my health fund?', answer: "You don't need a referral. If your private health extras cover includes chiropractic, we can process your claim on the spot through HICAPS, so you only pay the gap." },
       { question: 'Can you help after my baby is born?', answer: "Many mums come back in the months after birth, when feeding, lifting and carrying a baby can leave the neck and back sore. You're welcome to bring your baby along to your appointment." },
     ],
     relatedConditions: ['back-pain', 'sciatica', 'hip-pain', 'mid-back-pain'],
     relatedServices: ['chiropractic-adjustments', 'paediatric-chiropractic'],
+    nearbyAreas: {
+      heading: 'Pregnancy chiropractic in Tweed Heads South and nearby',
+      intro: "Our clinic is at 2/44 Greenway Drive in Tweed Heads South, on the ground floor with parking out the front. See how to find us from",
+      slugs: ['tweed-heads-south', 'banora-point', 'terranora'],
+    },
     relatedPosts: ['chiropractic-care-during-pregnancy', 'sciatica-during-pregnancy'],
   },
   {
