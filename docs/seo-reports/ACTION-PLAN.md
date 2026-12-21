@@ -16,26 +16,39 @@ Standing list kept by the weekly SEO ranking and AI-visibility report routine (s
    - Why: no ThreeBestRated page for Tweed Heads found. Banora is already on Localsearch's "best chiropractors in Tweed Heads South" page (checked 1 Dec). Healthdirect listing was requested 19 Oct and marked done 20 Nov in `docs/seo-agent/TODO.md`; listings can take weeks to appear, so check it shows for "chiropractor tweed heads south".
 
 3. **Keep asking every patient for a Google review** · High · ~5 min/day · since 2026-11-24 · Who: Sarah
-   - Why: Google shows 77 at 4.9 (Search Console `reviewStats`, 30 Nov; 75 on 24 Nov). Last known nearest competitor: 101 (19 Oct). No incentives, no on-site quotes (AHPRA).
+   - Why: Google shows 86 at 4.9 (Search Console `reviewStats`, 21 Dec; 82 on 14 Dec, 77 on 30 Nov, 75 on 24 Nov). The homepage badge file `reviews.ts` still says 75 (owned by the other routine). Last known nearest competitor: 101 (19 Oct). No incentives, no on-site quotes (AHPRA).
 
-4. **Improve head-term ranking: "chiropractor tweed heads" averages position 34.0 (364 impressions, 2 clicks; was 21.7 on 24 Nov), /areas/tweed-heads-south/ page-level 11.2 with 0 clicks** · High · ~1 hr · since 2026-11-24 · Who: Claude Code next run on/after 2026-12-14 (homepage title is protected; areas page edited 16 Nov)
-   - Why: 30 Nov data shows the head term slipping after the 16 Nov retitling (could be noise or the retitle; correlation only). The areas page sits just off page one. Re-measure after the 16 Nov retitling settles, then add a short local section/FAQ and internal links to /areas/tweed-heads-south/ from service pages.
+4. **Head-term ranking is still sliding and brand is slipping: "chiropractor tweed heads" averages position 40.4 (377 impressions, 3 clicks; 40.6 on 14 Dec, 21.7 on 24 Nov), "chiropractor banora point" 30.3 (133 imp; was 25.5), "chiropractor near me" 21.9, brand "banora chiropractic" 4.2 (was 1.4)** · High · ~1 hr · since 2026-11-24 · Who: James (decision) then Claude Code on/after 2027-01-11
+   - Why: four windows in a row of decline, now including the brand query (position 4.2 on 112 impressions, 33 clicks), which is new and worth a look in Search Console for a Google update or a competing listing. The homepage ranks for every head term and its title is protected, so James should decide whether to unprotect it. The service-page local links (PR #21, unmerged) need 4+ weeks to read once live.
 
-5. **Pregnancy and kids searches: ~85 impressions each for "chiropractic care during pregnancy" (pos 9.7) and "chiropractic care for kids" (pos 14.6), 0 clicks** · Medium · ~45 min · since 2026-11-24 · Who: Claude Code next run on/after 2026-12-14 (service/blog pages changed 16 Nov)
-   - Why: queries already rank near page one; sharper hedged, AHPRA-safe FAQ answers on the pregnancy and paediatric pages may lift CTR. Competitors Nurture and Tweed Coast Chiropractic own the local versions.
+5. **Watch kids and pregnancy queries after the edits** · Medium · ~15 min · since 2026-11-24 · Who: Claude Code on/after 2027-01-18
+   - Why: "chiropractic care for kids" (pos 13.5, 97 imp), "chiropractic care for children" (16.1, 67 imp) and "chiropractic care during pregnancy" (10.0, 106 imp) all have 0 clicks. Kids FAQs and the kids post were edited 21 Dec; pregnancy edits are in PR #21. Re-measure CTR after 4 weeks.
 
-6. **Sciatica post search CTR: 315 clicks on 29,790 impressions (1.1%), position 8.2** · Medium · ~30 min · since 2026-11-24 · Who: Claude Code next run on/after 2026-12-14 (title/meta edited 10 and 16 Nov)
-   - Why: by far the biggest traffic page, but 1.1% CTR. The internal-link half of this item is done (see Done); the title/meta half waits for the 14 Dec re-check.
+6. **Sciatica post: re-measure CTR after the 21 Dec title/meta change** · Medium · ~15 min · since 2026-11-24 · Who: Claude Code on/after 2027-01-18
+   - Why: 229 clicks on 22,934 impressions (1.0%), position 8.1 (21 Nov to 18 Dec); top queries "sciatica stretches" 6.5 (37 clicks of 2,187) and "sciatica exercises" 7.5. New title leads with "Sciatica Stretches". If CTR stays ~1% at position 6-8, the lever is the results page, not wording.
 
-7. **Re-test Kingscliff (pos 17.3), Murwillumbah (pos 28.8) and Coolangatta (7.3) suburb pages** · Medium · ~30 min · since 2026-11-24 · Who: Claude Code next run on/after 2026-12-14
-   - Why: suburb pages were rewritten 16 Nov; wait ~4 weeks before changing again.
+7. **Add a hedged local FAQ to the Kingscliff and Murwillumbah area pages** · Medium · ~30 min · since 2026-11-24 · Who: Claude Code next run
+   - Why: suburb pages rewritten 16 Nov, now 5 weeks old. 21 Nov to 18 Dec: Kingscliff 29.4 (201 imp, 0 clicks), Murwillumbah 30.0 (263 imp, 0 clicks), Coolangatta 15.2 (135 imp, 1 click), Banora Point 22.1 (239 imp), Tweed Heads South 13.8 (547 imp, 2 clicks), Terranora 39.4 (41 imp).
 
-8. **Add the missing Search Console follow-up: homepage CTR is 3.1% at page position 23.9 (79 clicks, 2,538 impressions) and /services/pregnancy-chiropractic/ is at position 40.1 while the pregnancy blog post gets 849 impressions at 14.7 with 0 clicks** · Medium · ~30 min · since 2026-11-30 · Who: Claude Code next run on/after 2026-12-14
-   - Why: the blog post outranks the service page for pregnancy queries; link the post to the service page and book page and tighten its FAQ. Waits for the 14 Dec window (both edited 16 Nov).
+8. **Homepage CTR is 3.1% at page position 32.3 (94 clicks, 2,999 impressions)** · Low · needs James · since 2026-11-30 · Who: James (homepage title is protected)
+   - Why: the homepage carries every head term; position slid from 23.9 (30 Nov) to 32.3. Only a decision on the protected title can change this; see item 4.
 
-9. **Approve the security-header change** · Low · see `docs/seo-agent/TODO.md` · Who: James (tracked by the other routine).
+9. **Homepage review badge is stale: `reviews.ts` says 75, Google shows 86 at 4.9** · Low · ~2 min · since 2026-12-14 · Who: the other weekly routine (it owns `reviews.ts`)
+   - Why: weekly routine updates this from `reviewStats`; flag only if still 75 after its next run.
+
+10. **Approve the security-header change** · Low · see `docs/seo-agent/TODO.md` · Who: James (tracked by the other routine).
 
 ## Done
+
+- [x] **Kids post, paediatric FAQs, sciatica retitle** · 2026-12-21 · all in `banora-website/src/data/`.
+  - `blog.ts` kids post body: "Yes — paediatric chiropractic care uses techniques..." became "All health care carries some risk, so it's a fair question... we only treat when we think it's appropriate"; closing link /about/ became /book/, plus a "results vary" line. Title and meta untouched.
+  - `services.ts` paediatric page: 5 to 7 FAQs (sore back from sport or school bag, hedged; no referral needed, with address and phone). The FAQPage JSON-LD picks them up.
+  - `blog.ts` sciatica post meta only: title "6 Sciatica Exercises & Stretches | Banora Chiropractic" became "Sciatica Stretches: 6 Exercises to Try | Banora Chiropractic" (60 chars); description now 157 chars, "may ease", adds "when to get assessed". Build and sitemap check passed (67 URLs).
+- The three 14 Dec items below are in PR #21, unmerged as of 21 Dec, so they are not live on `main`.
+
+- [x] **Link service pages to /areas/tweed-heads-south/ (head-term internal links)** · 2026-12-14 · `src/data/services.ts`: added a "nearby areas" block to chiropractic-adjustments, posture-correction and pregnancy-chiropractic. Before: none of these linked to the Tweed Heads South, Banora Point or Terranora area pages. After: each has a short paragraph with the clinic address and three descriptive links. Build and sitemap check passed (66 URLs); site check: no blocking problems.
+- [x] **Add "Can I go to a chiropractor while pregnant?" FAQ to the pregnancy service page** · 2026-12-14 · `src/data/services.ts`. Before: 5 FAQs. After: 6, hedged, with "Results vary between individuals" and a midwife/GP referral line (the page's FAQPage JSON-LD picks it up). Targets the many "can you go to a chiropractor while pregnant" queries at positions 6-10. Build passed.
+- [x] **Link the pregnancy blog post to the service page and booking, and soften the safety claim** · 2026-12-14 · `src/data/blog.ts` (that post only; title and meta untouched). Before: "Yes — chiropractic care is widely considered safe" and no link to /services/pregnancy-chiropractic/ or /book/. After: "Every pregnancy is different, but many women find gentle chiropractic care a reasonable option... check with your midwife or doctor", plus links to the service page and /book/. Build passed.
 
 - [x] **Apple Maps place card** · 2026-11-24, by hand (not this routine) · Hours corrected (Mon/Tue/Thu 8:30-6 with no lunch break, Fri 12-2, Sat 8-11:30), About text, "Schedule" button to /book/, logo, cover photo and 5 clinic photos added (Apple review up to 5 business days). Duplicate unclaimed listing reported from the Maps app.
 - [x] **Google Business Profile** · 2026-11-24, by hand · Description rewritten (AHPRA-safe; Palm Beach line removed), 5 services added (Chiropractic adjustments, Sports, Pregnancy, Paediatric, Posture correction), "Appointment not required" set. "Pain control clinic" category kept by choice; two older photo graphics with flagged claims kept by choice.
