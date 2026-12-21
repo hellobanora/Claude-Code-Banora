@@ -463,7 +463,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>Is chiropractic care safe for children?</h2>
 
-      <p>Yes — paediatric chiropractic care uses techniques that are specifically adapted for children's bodies. The pressure used for a baby or young child is nothing like the adjustments you might have seen or experienced yourself. For a newborn, we use about the same pressure you'd use to test if a piece of fruit is ripe — very gentle, very precise.</p>
+      <p>All health care carries some risk, so it's a fair question. Paediatric chiropractic care uses techniques that are adapted for children's bodies, and we only treat when we think it's appropriate. The pressure used for a baby or young child is nothing like the adjustments you might have seen or experienced yourself. For a newborn, we use about the same pressure you'd use to test if a piece of fruit is ripe — very gentle, very precise.</p>
 
       <p>Our chiropractors have experience working with children and babies, and we always take time to explain what we're doing so your child (and you) feel comfortable and informed throughout the visit.</p>
 
@@ -501,7 +501,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>If you have concerns about your child's posture, movement, comfort, or general wellbeing — it's always worth getting them assessed. The worst case is that everything's fine and you have peace of mind. The best case is that we identify something worth addressing early, before it becomes a bigger issue.</p>
 
-      <p>If you're in the Tweed Heads South area and would like to book a check-up for your child, we'd love to meet them. <a href="/services/paediatric-chiropractic/">Learn more about our paediatric chiropractic services</a> or book a consultation at <a href="/about/">Banora Chiropractic</a>.</p>
+      <p>If you're in the Tweed Heads South area and would like to book a check-up for your child, we'd love to meet them. <a href="/services/paediatric-chiropractic/">Learn more about our paediatric chiropractic services</a> or <a href="/book/">book a consultation at Banora Chiropractic</a>. Results vary between children, and we'll tell you honestly if we think another health professional is the better first step.</p>
     `,
     author: 'dr-paul-cater',
     publishDate: '2026-06-03',
@@ -851,8 +851,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'sciatica-exercises-and-stretches',
     title: '6 Sciatica Stretches and Exercises That May Help Relieve Your Pain',
-    metaTitle: '6 Sciatica Exercises & Stretches | Banora Chiropractic',
-    metaDescription: 'Six sciatica stretches and exercises from our Tweed Heads South chiropractors that may help ease sciatic nerve pain, with safety tips before you start.',
+    metaTitle: 'Sciatica Stretches: 6 Exercises to Try | Banora Chiropractic',
+    metaDescription: 'Six sciatica stretches and exercises that may ease sciatic nerve pain, plus what to avoid and when to get assessed. From our Tweed Heads South chiropractors.',
     excerpt: 'Sciatica pain can be relentless. Here are six stretches and exercises that may help ease sciatic nerve pain — along with guidance on what to avoid and when to get assessed.',
     content: `
       <p>If you have sciatica, you already know the pain. That deep ache in the buttock, the shooting sensation down the back of your leg, the numbness or tingling that makes it hard to get comfortable — it is not something you can just ignore.</p>
