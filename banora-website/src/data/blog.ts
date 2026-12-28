@@ -276,7 +276,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>Is chiropractic care safe during pregnancy?</h2>
 
-      <p>Yes — chiropractic care is widely considered safe during pregnancy when performed by a qualified practitioner who uses techniques appropriate for expectant mothers. We use specially designed pregnancy pillows and modified adjustments that avoid pressure on the abdomen at every stage.</p>
+      <p>Every pregnancy is different, but many women find gentle chiropractic care a reasonable option when it is provided by a qualified practitioner who uses techniques suited to pregnancy. If you're unsure, check with your midwife or doctor first. We use specially designed pregnancy pillows and modified adjustments that avoid pressure on the abdomen at every stage.</p>
 
       <p>Our chiropractors are trained to work with pregnant patients and will always take the time to understand where you are in your pregnancy and how you're feeling before recommending any care.</p>
 
@@ -308,7 +308,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>The postnatal period is another time when chiropractic care can be helpful. Labour and delivery place significant demands on the body — and then the feeding, carrying, and sleep deprivation of early parenthood add their own load. Many of our patients continue care after birth, and we also offer gentle checks for newborns.</p>
 
-      <p>If you're expecting and wondering whether chiropractic care might help you stay comfortable, come in for a chat. We see many pregnant patients at our <a href="/areas/tweed-heads-south/">Tweed Heads South</a> clinic and would love to support you through your pregnancy.</p>
+      <p>If you're expecting and wondering whether chiropractic care might help you stay comfortable, come in for a chat. We see many pregnant patients at our <a href="/areas/tweed-heads-south/">Tweed Heads South</a> clinic and would love to support you through your pregnancy. You can read more about our <a href="/services/pregnancy-chiropractic/">pregnancy chiropractic care</a>, or <a href="/book/">book an appointment online</a>. You don't need a referral, and results vary between individuals.</p>
     `,
     author: 'dr-james-shipway',
     publishDate: '2026-04-22',
