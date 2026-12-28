@@ -308,7 +308,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>The postnatal period is another time when chiropractic care can be helpful. Labour and delivery place significant demands on the body — and then the feeding, carrying, and sleep deprivation of early parenthood add their own load. Many of our patients continue care after birth, and we also offer gentle checks for newborns.</p>
 
-      <p>If you're expecting and wondering whether chiropractic care might help you stay comfortable, come in for a chat. We see many pregnant patients at our <a href="/areas/tweed-heads-south/">Tweed Heads South</a> clinic and would love to support you through your pregnancy.</p>
+      <p>If you're expecting and wondering whether chiropractic care might help you stay comfortable, come in for a chat. We see many pregnant patients at our <a href="/areas/tweed-heads-south/">Tweed Heads South</a> clinic and would love to support you through your pregnancy. You can read more about <a href="/services/pregnancy-chiropractic/">pregnancy chiropractic at Banora Chiropractic</a>, then <a href="/book/">book an appointment online</a> or call (07) 5599 2322.</p>
     `,
     author: 'dr-james-shipway',
     publishDate: '2026-04-22',
@@ -501,7 +501,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>If you have concerns about your child's posture, movement, comfort, or general wellbeing — it's always worth getting them assessed. The worst case is that everything's fine and you have peace of mind. The best case is that we identify something worth addressing early, before it becomes a bigger issue.</p>
 
-      <p>If you're in the Tweed Heads South area and would like to book a check-up for your child, we'd love to meet them. <a href="/services/paediatric-chiropractic/">Learn more about our paediatric chiropractic services</a> or book a consultation at <a href="/about/">Banora Chiropractic</a>.</p>
+      <p>If you're in the Tweed Heads South area and would like to book a check-up for your child, we'd love to meet them. <a href="/services/paediatric-chiropractic/">Learn more about our paediatric chiropractic services</a> or <a href="/book/">book your child's appointment online</a>, or call (07) 5599 2322.</p>
     `,
     author: 'dr-paul-cater',
     publishDate: '2026-06-03',
