@@ -1617,6 +1617,59 @@ export const blogPosts: BlogPost[] = [
     relatedConditions: ['back-pain', 'neck-pain', 'sciatica'],
     relatedPosts: ['how-to-set-up-your-home-office-to-protect-your-back', 'lower-back-pain-exercises', 'sciatica-exercises-and-stretches'],
   },
+  {
+    slug: 'sleep-position-and-back-pain',
+    title: 'Waking Up With Back Pain? How Your Sleep Position May Be Affecting Your Spine',
+    metaTitle: 'Sleep Position and Back Pain | Banora Chiropractic',
+    metaDescription: 'Waking up with back pain in Tweed Heads? Learn how sleep position may affect your spine and simple changes that can help. Book a consultation today.',
+    excerpt: 'Waking up stiff and sore? Your sleep position could be part of the problem. Here are simple, practical changes that may help you wake up feeling better.',
+    content: `
+<p>If you wake up stiff, sore or aching most mornings, your sleep position might be part of the story. Here in Tweed Heads, many of our patients tell us their back feels worse after a night in bed than after a day on their feet. The good news is that a few small changes may make a real difference to how you feel when the alarm goes off.</p>
+<h2>Why sleep position matters for your back</h2>
+<p>You spend roughly a third of your life in bed. During that time, your spine needs to rest in a neutral position, with its natural curves supported. When it is twisted, over-arched or flattened for hours at a time, muscles and joints can become irritated, and you may wake up stiff or sore.</p>
+<p>Your mattress and pillow matter too, but position is often the easiest thing to change. Results vary between individuals, so what suits one person may not suit another.</p>
+<h2>The three main sleep positions</h2>
+<p><strong>Side sleeping</strong> is a popular and often comfortable choice. To keep your spine in a good position:</p>
+<ul>
+<li>Place a pillow between your knees so your hips and pelvis stay level.</li>
+<li>Choose a pillow that fills the gap between your shoulder and ear, keeping your neck in line with your spine.</li>
+<li>Avoid curling into a tight ball, which can strain the lower back.</li>
+</ul>
+<p><strong>Back sleeping</strong> spreads your weight evenly and can suit many people. You may find it helpful to:</p>
+<ul>
+<li>Place a small pillow or rolled towel under your knees to ease tension in the lower back.</li>
+<li>Use a thinner pillow so your head is not pushed forward.</li>
+</ul>
+<p><strong>Stomach sleeping</strong> tends to be the hardest on your body. It flattens the natural curve of the lower back and forces your neck to rotate for hours. If you cannot shake the habit, try a very thin pillow (or none) under your head and a pillow under your hips to reduce strain.</p>
+<h2>Simple changes to try tonight</h2>
+<ol>
+<li><strong>Check your pillow height.</strong> Your neck should feel level, not tilted up or sagging down.</li>
+<li><strong>Add support where there are gaps.</strong> A pillow between the knees (side) or under the knees (back) is an easy start.</li>
+<li><strong>Ease into new positions.</strong> Habits are strong. Give yourself a couple of weeks before judging whether a change is helping.</li>
+<li><strong>Review your mattress.</strong> If it sags in the middle or is more than eight to ten years old, it may no longer give your spine the support it needs.</li>
+<li><strong>Move before bed.</strong> Gentle stretching or a short walk in the evening can help your muscles settle. Our <a href="/blog/lower-back-pain-exercises/">lower back pain exercises</a> are a good place to start.</li>
+</ol>
+<h2>Getting out of bed the kind way</h2>
+<p>Many people jolt upright and feel their back protest. Instead, roll onto your side, bring your knees up, and use your arms to push yourself up as your legs swing over the edge of the bed. It is a small habit that can reduce sudden strain first thing in the morning.</p>
+<h2>When sleep position is not the whole picture</h2>
+<p>Sometimes back pain keeps showing up no matter how many pillows you rearrange. Pain that wakes you at night, lasts more than a few days, or travels into the buttock or leg deserves a proper look. Joint stiffness, muscle tension and everyday habits such as long hours sitting can all contribute. You can read more about this in our guide to <a href="/blog/understanding-back-pain/">understanding back pain</a>.</p>
+<p>At Banora Chiropractic, we take the time to assess your spine, ask about your sleep and daily routine, and explain what we find in plain language. Depending on your needs, care may include <a href="/services/chiropractic-adjustments/">chiropractic adjustments</a>, posture advice and practical strategies you can use at home. Many patients find relief from ongoing stiffness with a tailored plan, though results vary between individuals. If your pain could be linked to a serious condition, we will refer you on to the right health professional.</p>
+<p>Learn more about how we approach <a href="/conditions/back-pain/">back pain care</a> at our Tweed Heads South clinic.</p>
+<h2>Ready for easier mornings?</h2>
+<p>If you are tired of waking up sore, we would love to help you work out why. We recommend a consultation to assess your individual needs. Book online or call us on (07) 5599 2322. No referral is required, and HICAPS is available on-site for instant health fund rebates.</p>
+    `,
+    author: 'dr-james-shipway',
+    publishDate: '2026-12-30',
+    status: 'published' as const,
+    category: 'Back Pain',
+    tags: ['sleep position back pain', 'waking up with back pain', 'best sleeping position', 'chiropractor Tweed Heads', 'lower back pain', 'pillow support'],
+    heroImage: '/images/pexels-karola-g-4506108.webp',
+    heroImageAlt: 'Person lying comfortably in bed on a supportive pillow, relaxed sleeping position',
+    readTime: 4,
+    relatedServices: ['chiropractic-adjustments', 'posture-correction'],
+    relatedConditions: ['back-pain'],
+    relatedPosts: ['lower-back-pain-exercises', 'understanding-back-pain'],
+  },
 ];
 
 // Helper functions
